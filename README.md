@@ -1,5 +1,5 @@
 
-<html lang="es"><head>
+<html lang="es"><head <meta name="google-site-verification" content="TU_CÓDIGO" />>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grupo KayuCalu EC | Inmobiliaria en Ecuador</title>
@@ -258,4 +258,4 @@ async function tryOpen(){if(await canAdm()){$('adm-msg').hidden=true;openAdm()}e
 $('adm-link').addEventListener('click',function(e){e.preventDefault();tryOpen()});
 if(location.hash==='#admin')tryOpen();
 })();</script>
-</body></html>
+</body></html>¨
