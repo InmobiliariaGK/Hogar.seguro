@@ -169,7 +169,7 @@ footer{padding:28px 0;color:var(--muted);font-size:.95rem}
   </div>
 </section>
 
-<div class="wrap"><footer>© 2026 Grupo KayuCalu EC. Ecuador.<p class="fadm" style="margin:6px 0 0"><a href="#admin" id="adm-link">Acceso administrador</a></p><p id="adm-msg" class="fadm" hidden>El acceso es solo para el propietario: abre esta página con tu cuenta de claude.ai.</p></footer></div>
+<div class="wrap"><footer>© 2026 Grupo KayuCalu EC. Ecuador.<p class="fadm" hidden style="margin:6px 0 0"><a href="#admin" id="adm-link">Acceso administrador</a></p><p id="adm-msg" class="fadm" hidden>El acceso es solo para el propietario: abre esta página con tu cuenta de claude.ai.</p></footer></div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Afiche de la propiedad"><button type="button" class="x" aria-label="Cerrar">×</button><img id="lbimg" alt=""></div>
 </template>
