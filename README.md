@@ -195,7 +195,7 @@ footer{padding:28px 0;color:var(--muted);font-size:.95rem}
   </div>
 </section>
 
-<div class="wrap"><footer>© 2026 Grupo KayuCalu EC. Ecuador.<p class="fadm" style="margin:6px 0 0"><a href="#admin" id="adm-link">Acceso administrador</a></p><p id="adm-msg" class="fadm" hidden>El acceso es solo para el propietario: abre esta página con tu cuenta de claude.ai.</p></footer></div>
+<div class="wrap"><footer>© 2026 Grupo KayuCalu EC. Ecuador.<p class="fadm" hidden style="margin:6px 0 0"><a href="#admin" id="adm-link">Acceso administrador</a></p><p id="adm-msg" class="fadm" hidden>El acceso es solo para el propietario: abre esta página con tu cuenta de claude.ai.</p></footer></div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Afiche de la propiedad"><button type="button" class="x" aria-label="Cerrar">×</button><img id="lbimg" alt=""></div>
 </template>
@@ -288,7 +288,7 @@ function openAdm(){var a=$('adm');if(!a){a=document.createElement('div');a.id='a
 a.innerHTML='<div class="adm-h"><strong>Administración</strong><button type="button" class="sm" data-a="close">Cerrar</button></div><div class="adm-tabs"><button type="button" class="sm" data-t="p">Propiedades</button><button type="button" class="sm" data-t="s">Textos y contacto</button></div><div class="adm-b" id="adm-b"></div><div class="adm-f"><span id="adm-st">Sin cambios</span><button type="button" class="sm pri" data-a="pub">Publicar cambios</button></div>';
 document.body.appendChild(a);a.addEventListener('click',onClick);a.addEventListener('input',onInput);a.addEventListener('change',onChange)}
 a.hidden=false;show()}
-async function canAdm(){try{if(!window.claude)return false;var u=await claude.use('user');if(!u)return false;return !!((await u.isOwner())||(await u.canEdit()))}catch(e){return false}}
+async function canAdm(){try{if(!window.claude)return false;var u=await claude.use('user');if(!u)return false;return !!(await u.isOwner())}catch(e){return false}}
 async function tryOpen(){if(await canAdm()){$('adm-msg').hidden=true;openAdm()}else{$('adm-msg').hidden=false}}
 $('adm-link').addEventListener('click',function(e){e.preventDefault();tryOpen()});
 if(location.hash==='#admin')tryOpen();
